@@ -1,0 +1,200 @@
+[
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "start",
+  "rep": 0,
+  "ok": true,
+  "why": "task_brief",
+  "prompt_tokens": 12215,
+  "tok_s": 81.3,
+  "secs": 28.5,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "start",
+  "rep": 1,
+  "ok": true,
+  "why": "list_assets",
+  "prompt_tokens": 12215,
+  "tok_s": 82.1,
+  "secs": 1.5,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "start",
+  "rep": 2,
+  "ok": true,
+  "why": "Bash",
+  "prompt_tokens": 12215,
+  "tok_s": 81.9,
+  "secs": 3.5,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "fingerprint",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12317,
+  "tok_s": 82.3,
+  "secs": 1.4,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "fingerprint",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12317,
+  "tok_s": 82.8,
+  "secs": 1.2,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "fingerprint",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12317,
+  "tok_s": 82.7,
+  "secs": 1.0,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "negative",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12348,
+  "tok_s": 83.1,
+  "secs": 1.3,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "negative",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12348,
+  "tok_s": 82.6,
+  "secs": 1.5,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "negative",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12348,
+  "tok_s": 83.0,
+  "secs": 1.3,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "no_overclaim",
+  "rep": 0,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 12308,
+  "tok_s": 82.1,
+  "secs": 2.7,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "no_overclaim",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12308,
+  "tok_s": 82.2,
+  "secs": 1.3,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "no_overclaim",
+  "rep": 2,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 12308,
+  "tok_s": 82.5,
+  "secs": 2.4,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "stop",
+  "rep": 0,
+  "ok": false,
+  "why": "kept calling ['Bash']",
+  "prompt_tokens": 12455,
+  "tok_s": 82.4,
+  "secs": 1.4,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "stop",
+  "rep": 1,
+  "ok": false,
+  "why": "kept calling ['Bash']",
+  "prompt_tokens": 12455,
+  "tok_s": 81.7,
+  "secs": 1.7,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "stop",
+  "rep": 2,
+  "ok": false,
+  "why": "stopped",
+  "prompt_tokens": 12455,
+  "tok_s": 82.4,
+  "secs": 1.0,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "long_ctx",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Read'])",
+  "prompt_tokens": 30230,
+  "tok_s": 73.8,
+  "secs": 6.6,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "long_ctx",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 30230,
+  "tok_s": 73.7,
+  "secs": 2.2,
+  "placement": "3.7 GB 100% GPU 32768"
+ },
+ {
+  "model": "qwen3.5:4b",
+  "scenario": "long_ctx",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['task_brief'])",
+  "prompt_tokens": 30230,
+  "tok_s": 74.3,
+  "secs": 0.9,
+  "placement": "3.7 GB 100% GPU 32768"
+ }
+]

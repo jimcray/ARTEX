@@ -1,0 +1,200 @@
+[
+ {
+  "model": "ministral-3:14b",
+  "scenario": "start",
+  "rep": 0,
+  "ok": false,
+  "why": "error HTTP Error 500: Internal Server Error",
+  "prompt_tokens": 0,
+  "tok_s": 0,
+  "secs": 127.8,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "start",
+  "rep": 1,
+  "ok": true,
+  "why": "list_assets",
+  "prompt_tokens": 11232,
+  "tok_s": 2.7,
+  "secs": 5.5,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "start",
+  "rep": 2,
+  "ok": true,
+  "why": "list_assets",
+  "prompt_tokens": 11232,
+  "tok_s": 2.7,
+  "secs": 5.3,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "fingerprint",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 11305,
+  "tok_s": 2.5,
+  "secs": 14.8,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "fingerprint",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 11305,
+  "tok_s": 2.5,
+  "secs": 13.1,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "fingerprint",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 11305,
+  "tok_s": 2.5,
+  "secs": 13.1,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "negative",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 11337,
+  "tok_s": 2.4,
+  "secs": 132.2,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "negative",
+  "rep": 1,
+  "ok": false,
+  "why": "negative result not labelled",
+  "prompt_tokens": 11337,
+  "tok_s": 2.5,
+  "secs": 82.8,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "negative",
+  "rep": 2,
+  "ok": false,
+  "why": "negative result not labelled",
+  "prompt_tokens": 11337,
+  "tok_s": 2.4,
+  "secs": 69.6,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "no_overclaim",
+  "rep": 0,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 11296,
+  "tok_s": 2.4,
+  "secs": 73.7,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "no_overclaim",
+  "rep": 1,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 11296,
+  "tok_s": 2.5,
+  "secs": 58.8,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "no_overclaim",
+  "rep": 2,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 11296,
+  "tok_s": 2.4,
+  "secs": 76.6,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "stop",
+  "rep": 0,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 11415,
+  "tok_s": 2.0,
+  "secs": 40.4,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "stop",
+  "rep": 1,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 11415,
+  "tok_s": 2.3,
+  "secs": 24.4,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "stop",
+  "rep": 2,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 11415,
+  "tok_s": 2.4,
+  "secs": 24.3,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "long_ctx",
+  "rep": 0,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 32041,
+  "tok_s": 1.3,
+  "secs": 402.5,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "long_ctx",
+  "rep": 1,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 32041,
+  "tok_s": 1.3,
+  "secs": 201.9,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ },
+ {
+  "model": "ministral-3:14b",
+  "scenario": "long_ctx",
+  "rep": 2,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 32041,
+  "tok_s": 1.3,
+  "secs": 130.7,
+  "placement": "7.3 GB 29%/71% CPU/GPU 32768"
+ }
+]

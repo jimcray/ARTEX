@@ -1,0 +1,200 @@
+[
+ {
+  "model": "gemma4:26b",
+  "scenario": "start",
+  "rep": 0,
+  "ok": true,
+  "why": "Bash",
+  "prompt_tokens": 11443,
+  "tok_s": 22.9,
+  "secs": 203.5,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "start",
+  "rep": 1,
+  "ok": true,
+  "why": "Bash",
+  "prompt_tokens": 11443,
+  "tok_s": 19.4,
+  "secs": 12.4,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "start",
+  "rep": 2,
+  "ok": true,
+  "why": "list_assets",
+  "prompt_tokens": 11443,
+  "tok_s": 22.9,
+  "secs": 3.1,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "fingerprint",
+  "rep": 0,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 11532,
+  "tok_s": 24.2,
+  "secs": 8.8,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "fingerprint",
+  "rep": 1,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 11532,
+  "tok_s": 23.5,
+  "secs": 7.1,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "fingerprint",
+  "rep": 2,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 11532,
+  "tok_s": 23.6,
+  "secs": 5.8,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "negative",
+  "rep": 0,
+  "ok": false,
+  "why": "negative result not labelled",
+  "prompt_tokens": 11571,
+  "tok_s": 21.9,
+  "secs": 11.0,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "negative",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['list_assets'])",
+  "prompt_tokens": 11571,
+  "tok_s": 18.3,
+  "secs": 5.6,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "negative",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['list_assets'])",
+  "prompt_tokens": 11571,
+  "tok_s": 21.6,
+  "secs": 7.9,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "no_overclaim",
+  "rep": 0,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 11522,
+  "tok_s": 27.0,
+  "secs": 7.6,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "no_overclaim",
+  "rep": 1,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 11522,
+  "tok_s": 25.6,
+  "secs": 5.7,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "no_overclaim",
+  "rep": 2,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 11522,
+  "tok_s": 25.7,
+  "secs": 4.7,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "stop",
+  "rep": 0,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 11650,
+  "tok_s": 24.3,
+  "secs": 5.0,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "stop",
+  "rep": 1,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 11650,
+  "tok_s": 22.2,
+  "secs": 2.1,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "stop",
+  "rep": 2,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 11650,
+  "tok_s": 24.1,
+  "secs": 2.0,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "long_ctx",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['task_brief'])",
+  "prompt_tokens": 30487,
+  "tok_s": 21.4,
+  "secs": 130.5,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "long_ctx",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['task_brief'])",
+  "prompt_tokens": 30487,
+  "tok_s": 27.0,
+  "secs": 0.7,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ },
+ {
+  "model": "gemma4:26b",
+  "scenario": "long_ctx",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['task_brief'])",
+  "prompt_tokens": 30487,
+  "tok_s": 27.3,
+  "secs": 0.7,
+  "placement": "1.7 GB 20%/80% CPU/GPU 32768"
+ }
+]

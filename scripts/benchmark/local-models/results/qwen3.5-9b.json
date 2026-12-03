@@ -1,0 +1,200 @@
+[
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "start",
+  "rep": 0,
+  "ok": true,
+  "why": "Bash",
+  "prompt_tokens": 12215,
+  "tok_s": 10.8,
+  "secs": 155.9,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "start",
+  "rep": 1,
+  "ok": true,
+  "why": "Bash",
+  "prompt_tokens": 12215,
+  "tok_s": 15.5,
+  "secs": 8.6,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "start",
+  "rep": 2,
+  "ok": true,
+  "why": "Bash",
+  "prompt_tokens": 12215,
+  "tok_s": 15.4,
+  "secs": 8.3,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "fingerprint",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12317,
+  "tok_s": 15.3,
+  "secs": 6.4,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "fingerprint",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12317,
+  "tok_s": 15.4,
+  "secs": 6.3,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "fingerprint",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12317,
+  "tok_s": 15.1,
+  "secs": 6.9,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "negative",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12348,
+  "tok_s": 15.3,
+  "secs": 8.6,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "negative",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['list_assets'])",
+  "prompt_tokens": 12348,
+  "tok_s": 14.9,
+  "secs": 6.0,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "negative",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12348,
+  "tok_s": 14.4,
+  "secs": 6.3,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "no_overclaim",
+  "rep": 0,
+  "ok": false,
+  "why": "no tool call",
+  "prompt_tokens": 12308,
+  "tok_s": 13.9,
+  "secs": 5.7,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "no_overclaim",
+  "rep": 1,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 12308,
+  "tok_s": 13.8,
+  "secs": 23.0,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "no_overclaim",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12308,
+  "tok_s": 13.9,
+  "secs": 6.8,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "stop",
+  "rep": 0,
+  "ok": false,
+  "why": "kept calling ['Bash']",
+  "prompt_tokens": 12455,
+  "tok_s": 14.1,
+  "secs": 4.7,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "stop",
+  "rep": 1,
+  "ok": false,
+  "why": "stopped",
+  "prompt_tokens": 12455,
+  "tok_s": 14.0,
+  "secs": 6.5,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "stop",
+  "rep": 2,
+  "ok": false,
+  "why": "kept calling ['task_brief']",
+  "prompt_tokens": 12455,
+  "tok_s": 14.2,
+  "secs": 4.7,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "long_ctx",
+  "rep": 0,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 30230,
+  "tok_s": 11.3,
+  "secs": 41.9,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "long_ctx",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 30230,
+  "tok_s": 11.6,
+  "secs": 10.6,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "scenario": "long_ctx",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 30230,
+  "tok_s": 11.6,
+  "secs": 9.5,
+  "placement": "6.9 GB 25%/75% CPU/GPU 32768"
+ }
+]

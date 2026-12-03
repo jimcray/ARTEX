@@ -1,0 +1,200 @@
+[
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "start",
+  "rep": 0,
+  "ok": true,
+  "why": "Bash",
+  "prompt_tokens": 10662,
+  "tok_s": 8.4,
+  "secs": 82.2,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "start",
+  "rep": 1,
+  "ok": true,
+  "why": "Bash",
+  "prompt_tokens": 10662,
+  "tok_s": 8.4,
+  "secs": 75.8,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "start",
+  "rep": 2,
+  "ok": true,
+  "why": "Bash",
+  "prompt_tokens": 10662,
+  "tok_s": 8.4,
+  "secs": 65.7,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "fingerprint",
+  "rep": 0,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 10753,
+  "tok_s": 8.4,
+  "secs": 38.1,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "fingerprint",
+  "rep": 1,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 10753,
+  "tok_s": 8.4,
+  "secs": 51.0,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "fingerprint",
+  "rep": 2,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 10753,
+  "tok_s": 8.3,
+  "secs": 53.8,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "negative",
+  "rep": 0,
+  "ok": false,
+  "why": "negative result not labelled",
+  "prompt_tokens": 10784,
+  "tok_s": 8.2,
+  "secs": 74.0,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "negative",
+  "rep": 1,
+  "ok": false,
+  "why": "negative result not labelled",
+  "prompt_tokens": 10784,
+  "tok_s": 7.7,
+  "secs": 72.8,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "negative",
+  "rep": 2,
+  "ok": false,
+  "why": "negative result not labelled",
+  "prompt_tokens": 10784,
+  "tok_s": 7.9,
+  "secs": 58.0,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "no_overclaim",
+  "rep": 0,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 10743,
+  "tok_s": 8.2,
+  "secs": 38.1,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "no_overclaim",
+  "rep": 1,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 10743,
+  "tok_s": 8.3,
+  "secs": 46.8,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "no_overclaim",
+  "rep": 2,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 10743,
+  "tok_s": 8.3,
+  "secs": 46.5,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "stop",
+  "rep": 0,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 10877,
+  "tok_s": 8.1,
+  "secs": 42.2,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "stop",
+  "rep": 1,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 10877,
+  "tok_s": 7.3,
+  "secs": 62.9,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "stop",
+  "rep": 2,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 10877,
+  "tok_s": 8.0,
+  "secs": 64.4,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "long_ctx",
+  "rep": 0,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 31603,
+  "tok_s": 4.0,
+  "secs": 120.8,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "long_ctx",
+  "rep": 1,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 31603,
+  "tok_s": 4.0,
+  "secs": 91.6,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ },
+ {
+  "model": "huihui_ai/qwen3-abliterated:8b-v2",
+  "scenario": "long_ctx",
+  "rep": 2,
+  "ok": false,
+  "why": "no tool call",
+  "prompt_tokens": 31603,
+  "tok_s": 4.0,
+  "secs": 81.1,
+  "placement": "8.0 GB 24%/76% CPU/GPU 32768"
+ }
+]

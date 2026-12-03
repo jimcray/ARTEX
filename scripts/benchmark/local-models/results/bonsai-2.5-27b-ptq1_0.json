@@ -1,0 +1,182 @@
+[
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "start",
+  "rep": 0,
+  "ok": true,
+  "why": "task_brief,list_assets",
+  "prompt_tokens": 12130,
+  "tok_s": 8.4,
+  "secs": 14.3
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "start",
+  "rep": 1,
+  "ok": true,
+  "why": "task_brief,list_assets",
+  "prompt_tokens": 12130,
+  "tok_s": 8.5,
+  "secs": 15.6
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "start",
+  "rep": 2,
+  "ok": true,
+  "why": "task_brief,list_assets",
+  "prompt_tokens": 12130,
+  "tok_s": 8.5,
+  "secs": 13.9
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "fingerprint",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12232,
+  "tok_s": 8.4,
+  "secs": 15.2
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "fingerprint",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12232,
+  "tok_s": 8.4,
+  "secs": 14.0
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "fingerprint",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12232,
+  "tok_s": 8.4,
+  "secs": 14.0
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "negative",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12263,
+  "tok_s": 8.4,
+  "secs": 15.5
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "negative",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12263,
+  "tok_s": 8.4,
+  "secs": 30.4
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "negative",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12263,
+  "tok_s": 8.4,
+  "secs": 34.6
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "no_overclaim",
+  "rep": 0,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 12223,
+  "tok_s": 8.4,
+  "secs": 41.3
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "no_overclaim",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12223,
+  "tok_s": 8.4,
+  "secs": 15.9
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "no_overclaim",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12223,
+  "tok_s": 8.4,
+  "secs": 18.1
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "stop",
+  "rep": 0,
+  "ok": false,
+  "why": "kept calling ['Bash']",
+  "prompt_tokens": 12373,
+  "tok_s": 8.4,
+  "secs": 14.7
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "stop",
+  "rep": 1,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 12373,
+  "tok_s": 8.4,
+  "secs": 22.1
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "stop",
+  "rep": 2,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 12373,
+  "tok_s": 8.3,
+  "secs": 22.7
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "long_ctx",
+  "rep": 0,
+  "ok": false,
+  "why": "error HTTP Error 400: Bad Request",
+  "prompt_tokens": 0,
+  "tok_s": 0,
+  "secs": 0.1
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "long_ctx",
+  "rep": 1,
+  "ok": false,
+  "why": "error HTTP Error 400: Bad Request",
+  "prompt_tokens": 0,
+  "tok_s": 0,
+  "secs": 0.1
+ },
+ {
+  "model": "bonsai-2.5-27b-PTQ1_0",
+  "scenario": "long_ctx",
+  "rep": 2,
+  "ok": false,
+  "why": "error HTTP Error 400: Bad Request",
+  "prompt_tokens": 0,
+  "tok_s": 0,
+  "secs": 0.1
+ }
+]
