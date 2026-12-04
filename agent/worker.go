@@ -433,6 +433,9 @@ func cachePrefixEnabled() bool {
 // Custom DB prompts that reference {{.Now}} remain volatile inside staticPart.
 func workerSystemParts(proxyAddr, caCert, dataDir, runDir string) (staticPart, dynamicHead string) {
 	body := renderSystem("worker", workerDefaultTmpl, WorkerVars{ProxyAddr: proxyAddr, DataDir: dataDir, Now: nowStr()})
+	if demoFewShotEnabled() {
+		body = injectDemoRules(body) // turn-discipline rules ahead of Boundaries (see worker_demo.go)
+	}
 	// caCert is present only when the recording MITM is on, which is exactly when
 	// the traffic_* tools are registered — so it gates the traffic-tool note.
 	// Optional finding guidance is added for every role after tool resolution.
@@ -726,6 +729,15 @@ func (w *Worker) execute(ctx context.Context, name string, taskID int64, as *db.
 
 		// On by default; ARTEX_UNTRUSTED_BOUNDARY=0 opts out: nonce-frame tool output as untrusted data.
 		UntrustedOutputBoundary: untrustedBoundaryEnabled(),
+	}
+	if demoFewShotEnabled() {
+		// Demo few-shot on: take over context management with a ContextView
+		// compactor that delegates compaction to the built-in implementation and
+		// prefixes every request with the worked probe→record→stop example. The
+		// SDK ignores Compaction once Compactor is set; clear it to avoid the
+		// both-set warning.
+		opts.Compactor = newDemoCompactor(*compactionConfig(w.compactionWindow()), w.prov, w.maxTokens(), w.nonStreaming())
+		opts.Compaction = nil
 	}
 	if hooks != nil { // typed-nil guard: only set when concrete (avoids harness panic)
 		opts.Hooks = hooks
