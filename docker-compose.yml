@@ -72,6 +72,9 @@ services:
       ARTEX_UPDATE_CHECK: ${ARTEX_UPDATE_CHECK:-}
       # Noise profile for target requests: off (default) | quiet | balanced | aggressive.
       ARTEX_NOISE_PROFILE: ${ARTEX_NOISE_PROFILE:-}
+      # Demo few-shot scaffolding for weak tool-use models: off by default; 1 injects
+      # turn-discipline rules + a worked probe->record->stop example per request.
+      ARTEX_WORKER_DEMO_FEWSHOT: ${ARTEX_WORKER_DEMO_FEWSHOT:-}
       ARTEX_TARGET_USER_AGENT: ${ARTEX_TARGET_USER_AGENT:-}
       # Hierarchical run budgets: unset or 0 = unlimited (no change). See README.
       ARTEX_TASK_BUDGET_TOKENS: ${ARTEX_TASK_BUDGET_TOKENS:-}
