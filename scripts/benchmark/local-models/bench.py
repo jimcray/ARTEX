@@ -11,7 +11,7 @@ import argparse, json, os, subprocess, time, urllib.request
 HOST = os.environ.get("OLLAMA_HOST", "127.0.0.1:11434")
 import jsonschema
 
-W = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "worker.json")))
+W = json.load(open(os.environ.get("WORKER_JSON", os.path.join(os.path.dirname(os.path.abspath(__file__)), "worker.json"))))
 TOOLS = [{"type": "function", "function": {"name": t["name"], "description": t["description"],
           "parameters": t["schema"]}} for t in W["tools"]]
 SCHEMA = {t["name"]: t["schema"] for t in W["tools"]}

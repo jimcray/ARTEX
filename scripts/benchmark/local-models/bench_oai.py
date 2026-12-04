@@ -11,6 +11,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bench  # noqa: E402
 
 HOST = os.environ.get("OAI_HOST", "127.0.0.1:8090")
+# Remote OpenAI-compatible endpoint (e.g. a marketplace API): full base URL, optional
+# bearer key and model name. When OAI_BASE is set it wins over OAI_HOST.
+BASE = os.environ.get("OAI_BASE", "").rstrip("/")
+API_KEY = os.environ.get("OAI_API_KEY", "")
+MODEL = os.environ.get("OAI_MODEL", "bonsai")
 
 
 def to_oai(msgs):
@@ -33,9 +38,17 @@ def to_oai(msgs):
 
 
 def chat(msgs, ctx, seed):
-    body = {"model": "bonsai", "messages": [{"role": "system", "content": bench.W["system"]}] + to_oai(msgs),
+    chat._t0 = time.time()
+    body = {"model": MODEL, "messages": [{"role": "system", "content": bench.W["system"]}] + to_oai(msgs),
             "tools": bench.TOOLS, "stream": False, "max_tokens": 4096, "temperature": 0.6, "top_p": 0.95, "seed": seed}
-    req = urllib.request.Request(f"http://{HOST}/v1/chat/completions", json.dumps(body).encode(), {"Content-Type": "application/json"})
+    if BASE:
+        url = BASE + "/chat/completions"
+    else:
+        url = f"http://{HOST}/v1/chat/completions"
+    headers = {"Content-Type": "application/json"}
+    if API_KEY:
+        headers["Authorization"] = "Bearer " + API_KEY
+    req = urllib.request.Request(url, json.dumps(body).encode(), headers)
     with urllib.request.urlopen(req, timeout=1800) as resp:
         r = json.load(resp)
     msg = r["choices"][0]["message"]
@@ -48,6 +61,9 @@ def chat(msgs, ctx, seed):
             args = {"__unparseable__": args}
         tcs.append({"function": {"name": c["function"]["name"], "arguments": args}})
     t = r.get("timings", {})
+    if not t.get("predicted_per_second"):
+        ct = r.get("usage", {}).get("completion_tokens", 0)
+        t["predicted_per_second"] = ct / max(time.time() - chat._t0, 0.1)
     return {"message": {"content": msg.get("content") or "", "tool_calls": tcs},
             "prompt_eval_count": r.get("usage", {}).get("prompt_tokens", 0), "tok_s": t.get("predicted_per_second", 0)}
 

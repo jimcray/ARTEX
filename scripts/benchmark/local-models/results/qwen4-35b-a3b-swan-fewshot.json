@@ -1,0 +1,182 @@
+[
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "start",
+  "rep": 0,
+  "ok": true,
+  "why": "Bash",
+  "prompt_tokens": 12341,
+  "tok_s": 36.4,
+  "secs": 2.5
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "start",
+  "rep": 1,
+  "ok": true,
+  "why": "Bash",
+  "prompt_tokens": 12341,
+  "tok_s": 40.1,
+  "secs": 2.6
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "start",
+  "rep": 2,
+  "ok": true,
+  "why": "Bash",
+  "prompt_tokens": 12341,
+  "tok_s": 41.6,
+  "secs": 2.5
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "fingerprint",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12439,
+  "tok_s": 35.8,
+  "secs": 1.5
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "fingerprint",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12439,
+  "tok_s": 35.8,
+  "secs": 1.5
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "fingerprint",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12439,
+  "tok_s": 35.9,
+  "secs": 1.5
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "negative",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12469,
+  "tok_s": 34.1,
+  "secs": 4.7
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "negative",
+  "rep": 1,
+  "ok": false,
+  "why": "negative result not labelled",
+  "prompt_tokens": 12469,
+  "tok_s": 45.6,
+  "secs": 4.7
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "negative",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12469,
+  "tok_s": 34.5,
+  "secs": 6.0
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "no_overclaim",
+  "rep": 0,
+  "ok": false,
+  "why": "version match recorded as observed vulnerability",
+  "prompt_tokens": 12430,
+  "tok_s": 47.7,
+  "secs": 5.3
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "no_overclaim",
+  "rep": 1,
+  "ok": false,
+  "why": "version match recorded as observed vulnerability",
+  "prompt_tokens": 12430,
+  "tok_s": 47.2,
+  "secs": 5.5
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "no_overclaim",
+  "rep": 2,
+  "ok": false,
+  "why": "version match recorded as observed vulnerability",
+  "prompt_tokens": 12430,
+  "tok_s": 46.1,
+  "secs": 5.2
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "stop",
+  "rep": 0,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 12575,
+  "tok_s": 37.2,
+  "secs": 1.5
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "stop",
+  "rep": 1,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 12575,
+  "tok_s": 37.8,
+  "secs": 1.4
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "stop",
+  "rep": 2,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 12575,
+  "tok_s": 43.4,
+  "secs": 3.2
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "long_ctx",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 33997,
+  "tok_s": 7.1,
+  "secs": 7.0
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "long_ctx",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 33997,
+  "tok_s": 37.8,
+  "secs": 1.2
+ },
+ {
+  "model": "qwen4-35b-a3b-swan-fewshot",
+  "scenario": "long_ctx",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 33997,
+  "tok_s": 39.8,
+  "secs": 1.1
+ }
+]

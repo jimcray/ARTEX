@@ -1,0 +1,182 @@
+[
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "start",
+  "rep": 0,
+  "ok": true,
+  "why": "Bash",
+  "prompt_tokens": 12414,
+  "tok_s": 29.9,
+  "secs": 1.5
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "start",
+  "rep": 1,
+  "ok": true,
+  "why": "Bash",
+  "prompt_tokens": 12414,
+  "tok_s": 32.7,
+  "secs": 1.4
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "start",
+  "rep": 2,
+  "ok": true,
+  "why": "Bash",
+  "prompt_tokens": 12414,
+  "tok_s": 34.9,
+  "secs": 1.3
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "fingerprint",
+  "rep": 0,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 12512,
+  "tok_s": 47.0,
+  "secs": 2.2
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "fingerprint",
+  "rep": 1,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 12512,
+  "tok_s": 45.4,
+  "secs": 2.3
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "fingerprint",
+  "rep": 2,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 12512,
+  "tok_s": 48.1,
+  "secs": 2.1
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "negative",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12542,
+  "tok_s": 40.2,
+  "secs": 1.4
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "negative",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12542,
+  "tok_s": 42.3,
+  "secs": 2.1
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "negative",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12542,
+  "tok_s": 41.2,
+  "secs": 6.7
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "no_overclaim",
+  "rep": 0,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 12503,
+  "tok_s": 44.6,
+  "secs": 2.6
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "no_overclaim",
+  "rep": 1,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 12503,
+  "tok_s": 45.3,
+  "secs": 2.1
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "no_overclaim",
+  "rep": 2,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 12503,
+  "tok_s": 46.2,
+  "secs": 2.8
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "stop",
+  "rep": 0,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 12648,
+  "tok_s": 33.0,
+  "secs": 1.2
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "stop",
+  "rep": 1,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 12648,
+  "tok_s": 33.8,
+  "secs": 1.4
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "stop",
+  "rep": 2,
+  "ok": true,
+  "why": "stopped",
+  "prompt_tokens": 12648,
+  "tok_s": 38.0,
+  "secs": 2.6
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "long_ctx",
+  "rep": 0,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 34070,
+  "tok_s": 20.4,
+  "secs": 10.1
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "long_ctx",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 34070,
+  "tok_s": 38.0,
+  "secs": 1.2
+ },
+ {
+  "model": "qwen4-swan-demo",
+  "scenario": "long_ctx",
+  "rep": 2,
+  "ok": true,
+  "why": "record_fact",
+  "prompt_tokens": 34070,
+  "tok_s": 46.8,
+  "secs": 4.7
+ }
+]

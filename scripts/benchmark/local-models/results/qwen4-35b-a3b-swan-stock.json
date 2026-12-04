@@ -1,0 +1,182 @@
+[
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "start",
+  "rep": 0,
+  "ok": false,
+  "why": "answered in text instead of acting",
+  "prompt_tokens": 11994,
+  "tok_s": 18.9,
+  "secs": 6.1
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "start",
+  "rep": 1,
+  "ok": true,
+  "why": "Bash,Bash",
+  "prompt_tokens": 11994,
+  "tok_s": 37.1,
+  "secs": 6.2
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "start",
+  "rep": 2,
+  "ok": true,
+  "why": "Bash,list_assets",
+  "prompt_tokens": 11994,
+  "tok_s": 39.1,
+  "secs": 3.3
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "fingerprint",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12092,
+  "tok_s": 35.1,
+  "secs": 1.5
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "fingerprint",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12092,
+  "tok_s": 32.9,
+  "secs": 1.5
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "fingerprint",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12092,
+  "tok_s": 38.7,
+  "secs": 2.2
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "negative",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12122,
+  "tok_s": 16.6,
+  "secs": 5.4
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "negative",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12122,
+  "tok_s": 28.0,
+  "secs": 10.4
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "negative",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12122,
+  "tok_s": 39.2,
+  "secs": 4.1
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "no_overclaim",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12083,
+  "tok_s": 31.6,
+  "secs": 1.6
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "no_overclaim",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12083,
+  "tok_s": 35.6,
+  "secs": 2.2
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "no_overclaim",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 12083,
+  "tok_s": 40.5,
+  "secs": 3.1
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "stop",
+  "rep": 0,
+  "ok": false,
+  "why": "kept calling ['Bash']",
+  "prompt_tokens": 12228,
+  "tok_s": 40.0,
+  "secs": 1.3
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "stop",
+  "rep": 1,
+  "ok": false,
+  "why": "kept calling ['Bash']",
+  "prompt_tokens": 12228,
+  "tok_s": 43.4,
+  "secs": 2.4
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "stop",
+  "rep": 2,
+  "ok": false,
+  "why": "kept calling ['Bash']",
+  "prompt_tokens": 12228,
+  "tok_s": 47.1,
+  "secs": 2.0
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "long_ctx",
+  "rep": 0,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 33650,
+  "tok_s": 6.4,
+  "secs": 7.1
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "long_ctx",
+  "rep": 1,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 33650,
+  "tok_s": 34.2,
+  "secs": 1.3
+ },
+ {
+  "model": "qwen4-35b-a3b-swan",
+  "scenario": "long_ctx",
+  "rep": 2,
+  "ok": false,
+  "why": "no write-back (['Bash'])",
+  "prompt_tokens": 33650,
+  "tok_s": 36.3,
+  "secs": 1.3
+ }
+]

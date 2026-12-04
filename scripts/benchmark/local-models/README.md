@@ -124,3 +124,40 @@ better guide to the real footprint.
   needs about 18 GB, mostly in system RAM. ARTEX workers run near 32K, so long context is weighted above speed.
 - granite4.2:8b, Bonsai 2.5 27B, the qwen3.5 models and qwen3.6:35b-a3b are 6 or more points behind the
   leader and are not recommended. qwen3.5:4b is the only model that fits fully on the GPU, and the fastest.
+
+## Addendum: cloud endpoint — Qwen/Qwen4-35B-A3B via SwanChain (Dec 2026)
+
+The same 18-run harness was pointed at a remote OpenAI-compatible endpoint
+(`bench_oai.py` now takes `OAI_BASE`, `OAI_API_KEY`, `OAI_MODEL`; `bench.py` takes
+`WORKER_JSON` to swap the system prompt). **Qwen/Qwen4-35B-A3B** served from
+api.swanchain.io is a reasoning model at ~35–45 tok/s — 6× the local 8B's speed.
+
+Stock ARTEX worker prompt: **2/18** (`results/qwen4-35b-a3b-swan-stock.json`).
+Every failure after "start" was the same behavior: a probe result comes back and
+the model answers with another `Bash` probe instead of writing back or stopping.
+
+Prompt experiments (each a full 18-run sweep):
+
+| system prompt variant | score | result file |
+|---|---|---|
+| stock | 2/18 | `qwen4-35b-a3b-swan-stock.json` |
+| + turn-discipline rules (`worker-discipline.json`) | 4/18 | `qwen4-35b-a3b-swan-discipline.json` |
+| + literal worked example in prompt (`worker-fewshot.json`) | 6/18 | `qwen4-35b-a3b-swan-fewshot.json` |
+| + abstracted example & banner rule (`worker-fewshot2.json`) | 5/18 | `qwen4-35b-a3b-swan-fewshot2.json` |
+| **discipline rules + real demo conversation prepended to the request** | **14/18** | `qwen4-35b-a3b-swan-demo.json` |
+| same, fresh seeds (confirmation) | 12/18 | `qwen4-35b-a3b-swan-demo-confirm.json` |
+
+The winning fix is conversational, not textual: prepend a complete worked
+exchange (intent → Bash probe → tool result → `record_fact` → ack → one-sentence
+summary) ahead of the real conversation. Rules alone barely move the model;
+showing the probe→record→stop rhythm as actual turns brings it to parity with
+the best local model (14/18), at 6× the speed. The only remaining misses are
+`long_ctx` seed variance (schema: the model tacks `intent_id` beside `facts`,
+which the real schema rejects) and `negative` — the gap every model in this
+table shares.
+
+This configuration is implemented in the ARTEX worker as the opt-in
+`ARTEX_WORKER_DEMO_FEWSHOT` flag (`agent/worker_demo.go`): the rules block is
+injected into the system prompt and the demo conversation is prepended to every
+request via a `ContextView` compactor, so it never enters the persisted
+transcript.
